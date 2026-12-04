@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0f05"/>
+      <stop offset="55%" stop-color="#3b1a06"/>
+      <stop offset="100%" stop-color="#0b0a12"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="50%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="640" cy="120" r="180" fill="#f97316" opacity="0.18"/>
+  <circle cx="140" cy="500" r="160" fill="#fbbf24" opacity="0.12"/>
+  <path d="M0 480 Q200 400 400 470 T800 430 V600 H0 Z" fill="#f97316" opacity="0.10"/>
+  <text x="60" y="180" fill="#fbbf24" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="6">CENNA SHOP</text>
+  <text x="56" y="290" fill="url(#flame)" font-family="Arial, sans-serif" font-size="96" font-weight="900">FREE FIRE</text>
+  <text x="60" y="370" fill="#ffffff" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="10">GAME ACCOUNT</text>
+  <rect x="60" y="420" width="230" height="46" rx="23" fill="#f97316" opacity="0.18" stroke="#f97316" stroke-width="1.5"/>
+  <text x="88" y="450" fill="#fdba74" font-family="Arial, sans-serif" font-size="20" font-weight="700">ĐÃ XÁC MINH</text>
+  <text x="60" y="540" fill="#94a3b8" font-family="Arial, sans-serif" font-size="20">Giao thông tin đăng nhập ngay</text>
+</svg>
