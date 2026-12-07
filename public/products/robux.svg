@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04140d"/>
+      <stop offset="60%" stop-color="#062a1c"/>
+      <stop offset="100%" stop-color="#080a14"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="650" cy="460" r="180" fill="#10b981" opacity="0.16"/>
+  <circle cx="140" cy="110" r="150" fill="#6ee7b7" opacity="0.12"/>
+  <circle cx="620" cy="170" r="52" fill="url(#coin)" opacity="0.7"/>
+  <text x="596" y="188" fill="#03251a" font-family="Arial, sans-serif" font-size="42" font-weight="900">R</text>
+  <text x="60" y="180" fill="#6ee7b7" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="6">CENNA SHOP</text>
+  <text x="56" y="300" fill="url(#coin)" font-family="Arial, sans-serif" font-size="104" font-weight="900">ROBUX</text>
+  <text x="60" y="375" fill="#ffffff" font-family="Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="6">NẠP ROBLOX</text>
+  <rect x="60" y="420" width="250" height="46" rx="23" fill="#10b981" opacity="0.16" stroke="#10b981" stroke-width="1.5"/>
+  <text x="88" y="450" fill="#6ee7b7" font-family="Arial, sans-serif" font-size="20" font-weight="700">GIAO TRONG NGÀY</text>
+  <text x="60" y="540" fill="#94a3b8" font-family="Arial, sans-serif" font-size="20">Cần cung cấp username Roblox</text>
+</svg>
