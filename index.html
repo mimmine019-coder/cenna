@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tạo cấu hình độ nhạy Free Fire gợi ý theo thiết bị và phong cách chơi của bạn."
+    />
+    <meta name="theme-color" content="#0d0d0f" />
+    <title>ĐỎ NHẠY FF — Tạo độ nhạy của bạn</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23790b13'/%3E%3Cpath d='M32 13v13m0 12v13M13 32h13m12 0h13' stroke='%23ff3548' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='8' fill='none' stroke='%23fff0dc' stroke-width='4'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div class="page-glow page-glow-top" aria-hidden="true"></div>
+    <div class="page-glow page-glow-bottom" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="ĐỎ NHẠY FF - Trang chủ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M20 5v9m0 12v9M5 20h9m12 0h9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+            <circle cx="20" cy="20" r="6.2" stroke="currentColor" stroke-width="2.6" />
+            <circle cx="20" cy="20" r="1.8" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-name">ĐỎ NHẠY <span>FF</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="#cach-hoat-dong">Cách hoạt động</a>
+        <a href="#tao-cau-hinh">Tạo cấu hình</a>
+        <a href="#lich-su">Lịch sử</a>
+        <a class="nav-cta" href="#tao-cau-hinh">Bắt đầu <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> BỘ TẠO ĐỘ NHẠY CÁ NHÂN</div>
+          <h1>TẠO ĐỘ NHẠY<br />FREE FIRE<span class="heading-period">.</span></h1>
+          <p class="hero-description">
+            Tạo cấu hình độ nhạy phù hợp với thiết bị của bạn. Một điểm bắt đầu rõ ràng,
+            để bạn tinh chỉnh theo cách mình chơi.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#tao-cau-hinh">
+              BẮT ĐẦU NGAY <span class="button-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="text-link" href="#cach-hoat-dong">Tìm hiểu thêm <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-icon" aria-hidden="true">✳</span>
+            <span>Gợi ý tham khảo · Không cần đăng nhập</span>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Minh họa tâm ngắm và cấu hình độ nhạy">
+          <div class="art-orbit orbit-outer"></div>
+          <div class="art-orbit orbit-inner"></div>
+          <div class="art-crosshair" aria-hidden="true">
+            <span class="cross-line cross-top"></span>
+            <span class="cross-line cross-right"></span>
+            <span class="cross-line cross-bottom"></span>
+            <span class="cross-line cross-left"></span>
+            <span class="cross-center"></span>
+          </div>
+          <div class="art-card art-card-top">
+            <span class="art-card-icon">⌖</span>
+            <span><small>ĐỘ CHÍNH XÁC</small><strong>Theo thiết bị của bạn</strong></span>
+            <span class="live-dot"></span>
+          </div>
+          <div class="art-card art-card-bottom">
+            <span class="mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            <span><small>THÔNG SỐ GỢI Ý</small><strong>6 giá trị · Thang 0–200</strong></span>
+          </div>
+          <span class="art-coordinate coordinate-one">00<span> / </span>06</span>
+          <span class="art-coordinate coordinate-two">TÙY CHỈNH · 0–200</span>
+        </div>
+        <div class="hero-bottom-line"><span>ĐIỀU CHỈNH THEO PHONG CÁCH CỦA BẠN</span><span>01 — 03</span></div>
+      </section>
+
+      <section class="features section-wrap" id="cach-hoat-dong">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> THIẾT KẾ CHO CÁCH BẠN CHƠI</div>
+            <h2>Ít đoán mò.<br /><span>Nhiều chủ động hơn.</span></h2>
+          </div>
+          <p>Một cấu hình khởi điểm dựa trên lựa chọn của bạn — không phải một lời hứa thần kỳ.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-index">01 / THIẾT BỊ</span>
+            <div class="feature-icon icon-device" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><rect x="8" y="3.5" width="16" height="25" rx="3" stroke="currentColor" stroke-width="1.7" /><path d="M13 7h6M14.5 24.5h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /></svg>
+            </div>
+            <h3>Đúng thiết bị của bạn</h3>
+            <p>Chọn iOS hoặc Android, nhập tên máy bất kỳ — kể cả thiết bị mới hoặc chưa có trong danh sách.</p>
+            <span class="feature-rule"></span>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">02 / PHONG CÁCH</span>
+            <div class="feature-icon icon-tune" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M5 9h22M5 16h22M5 23h22" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /><circle cx="12" cy="9" r="3" fill="#1c1b20" stroke="currentColor" stroke-width="1.7" /><circle cx="21" cy="16" r="3" fill="#1c1b20" stroke="currentColor" stroke-width="1.7" /><circle cx="14" cy="23" r="3" fill="#1c1b20" stroke="currentColor" stroke-width="1.7" /></svg>
+            </div>
+            <h3>Chọn nhịp độ của bạn</h3>
+            <p>Ba mức Thấp, Vừa, Cao tạo ra các bộ thông số khởi điểm khác nhau để bạn dễ bắt đầu.</p>
+            <span class="feature-rule"></span>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">03 / TINH CHỈNH</span>
+            <div class="feature-icon icon-save" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M16 4v15m0 0 6-6m-6 6-6-6M6 22v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </div>
+            <h3>Lưu lại, chỉnh dần</h3>
+            <p>Kéo thanh trượt, sao chép nhanh và lưu cấu hình yêu thích ngay trên thiết bị của bạn.</p>
+            <span class="feature-rule"></span>
+          </article>
+        </div>
+      </section>
+
+      <section class="generator-section section-wrap" id="tao-cau-hinh">
+        <div class="section-heading generator-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> BẮT ĐẦU TRONG VÀI GIÂY</div>
+            <h2>Thiết lập <span>của bạn.</span></h2>
+          </div>
+          <span class="step-counter"><b>01</b> / 02 &nbsp; THIẾT BỊ <i>—</i> CẤU HÌNH</span>
+        </div>
+
+        <form class="setup-card" id="generator-form">
+          <div class="setup-card-header">
+            <div class="setup-title">
+              <span class="step-icon">01</span>
+              <div><h3>Thông tin thiết bị</h3><p>Chọn thiết bị và phong cách chơi của bạn.</p></div>
+            </div>
+            <span class="required-note"><span>*</span> Thông tin bắt buộc</span>
+          </div>
+
+          <div class="form-grid">
+            <label class="field">
+              <span class="field-label">HỆ ĐIỀU HÀNH <span>*</span></span>
+              <span class="select-wrap">
+                <select id="operating-system" name="operatingSystem">
+                  <option value="ios">iOS</option>
+                  <option value="android">Android</option>
+                </select>
+                <span class="select-chevron" aria-hidden="true">⌄</span>
+              </span>
+            </label>
+            <label class="field">
+              <span class="field-label">LOẠI THIẾT BỊ <span>*</span></span>
+              <span class="select-wrap">
+                <select id="device-type" name="deviceType">
+                  <option value="iphone">iPhone</option>
+                  <option value="ipad">iPad</option>
+                  <option value="android-phone">Điện thoại Android</option>
+                  <option value="android-tablet">Máy tính bảng Android</option>
+                </select>
+                <span class="select-chevron" aria-hidden="true">⌄</span>
+              </span>
+            </label>
+            <label class="field field-model">
+              <span class="field-label">TÊN THIẾT BỊ <span>*</span></span>
+              <span class="input-wrap">
+                <span class="input-symbol" aria-hidden="true">⌕</span>
+                <input
+                  id="device-model"
+                  name="deviceModel"
+                  type="text"
+                  list="model-suggestions"
+                  placeholder="Ví dụ: iPhone 15 Pro, Galaxy S24..."
+                  autocomplete="off"
+                  maxlength="80"
+                  required
+                />
+              </span>
+              <datalist id="model-suggestions">
+                <option value="iPhone 15 Pro"></option>
+                <option value="iPhone 14"></option>
+                <option value="iPad Pro 11-inch"></option>
+                <option value="Samsung Galaxy S24"></option>
+                <option value="Samsung Galaxy A54"></option>
+                <option value="Xiaomi 14"></option>
+                <option value="Google Pixel 8"></option>
+                <option value="OnePlus 12"></option>
+              </datalist>
+              <span class="field-hint">Không có trong gợi ý? Cứ nhập tên thiết bị của bạn.</span>
+            </label>
+          </div>
+
+          <div class="preference-block">
+            <div class="preference-label">
+              <span class="field-label">MỨC ĐỘ NHẠY <span>*</span></span>
+              <span class="preference-hint">Chọn nhịp độ phù hợp với lối chơi của bạn</span>
+            </div>
+            <div class="preference-options" role="radiogroup" aria-label="Mức độ nhạy">
+              <label class="preference-option">
+                <input type="radio" name="preference" value="low" />
+                <span class="preference-card"><span class="preference-mark"></span><span><b>Thấp</b><small>Chắc tay, kiểm soát</small></span><span class="preference-bars bars-low"><i></i><i></i><i></i></span></span>
+              </label>
+              <label class="preference-option">
+                <input type="radio" name="preference" value="medium" checked />
+                <span class="preference-card"><span class="preference-mark"></span><span><b>Vừa</b><small>Cân bằng linh hoạt</small></span><span class="preference-bars bars-medium"><i></i><i></i><i></i></span></span>
+              </label>
+              <label class="preference-option">
+                <input type="radio" name="preference" value="high" />
+                <span class="preference-card"><span class="preference-mark"></span><span><b>Cao</b><small>Phản hồi nhanh</small></span><span class="preference-bars bars-high"><i></i><i></i><i></i></span></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-footer">
+            <span class="privacy-note"><span aria-hidden="true">◈</span> Thông tin của bạn được lưu trên thiết bị này.</span>
+            <button class="button button-primary generate-button" id="generate-button" type="submit">
+              <span class="button-label">TẠO CẤU HÌNH</span><span class="button-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </form>
+
+        <section class="results-section" id="results" aria-labelledby="results-title" hidden>
+          <div class="results-topline">
+            <div>
+              <div class="eyebrow"><span class="eyebrow-dot"></span> CẤU HÌNH GỢI Ý CỦA BẠN</div>
+              <h2 id="results-title">Sẵn sàng <span>tinh chỉnh.</span></h2>
+            </div>
+            <div class="result-actions">
+              <button class="button button-quiet" id="copy-button" type="button"><span aria-hidden="true">▣</span> SAO CHÉP</button>
+              <button class="button button-outline" id="regenerate-button" type="button"><span aria-hidden="true">↻</span> TẠO LẠI</button>
+            </div>
+          </div>
+
+          <div class="result-device-card">
+            <span class="result-device-icon" aria-hidden="true">⌕</span>
+            <div class="result-device-copy"><small>THIẾT BỊ ĐANG THIẾT LẬP</small><strong id="result-device">—</strong></div>
+            <div class="result-tags"><span id="result-os">iOS</span><span id="result-type">iPhone</span><span class="tag-preference" id="result-preference">Vừa</span></div>
+          </div>
+
+          <div class="result-grid">
+            <article class="settings-card">
+              <div class="settings-heading">
+                <div><span class="eyebrow"><span class="eyebrow-dot"></span> ĐỘ NHẠY</span><h3>Thông số ngắm</h3></div>
+                <span class="range-badge">THANG 0 — 200</span>
+              </div>
+              <div class="sensitivity-list" id="sensitivity-list"></div>
+              <div class="fire-button-row">
+                <div class="fire-button-icon" aria-hidden="true"><span></span></div>
+                <div class="fire-copy"><strong>Nút bắn</strong><small>Kích thước gợi ý · Có thể tùy chỉnh trong game</small></div>
+                <div class="fire-adjust">
+                  <button type="button" aria-label="Giảm kích thước nút bắn" data-fire-step="-1">−</button>
+                  <strong id="fire-value">52<span>%</span></strong>
+                  <button type="button" aria-label="Tăng kích thước nút bắn" data-fire-step="1">+</button>
+                </div>
+              </div>
+              <label class="fire-slider-label" for="fire-slider"><span>NHỎ</span><input id="fire-slider" type="range" min="0" max="100" value="52" /><span>LỚN</span></label>
+            </article>
+
+            <aside class="result-side">
+              <div class="save-card">
+                <div class="save-card-symbol" aria-hidden="true">✳</div>
+                <h3>Lưu lại cấu hình</h3>
+                <p>Giữ lại thông số này trên thiết bị để dễ dàng so sánh sau này.</p>
+                <button class="button button-primary save-button" id="save-button" type="button">LƯU CẤU HÌNH <span aria-hidden="true">＋</span></button>
+              </div>
+              <div class="disclaimer-card"><span aria-hidden="true">ⓘ</span><p><strong>Gợi ý khởi điểm, không phải công thức hoàn hảo.</strong> Tính từ mức nhạy đã chọn, điều chỉnh nhẹ theo hệ điều hành và loại máy; tên model chỉ tạo biến thiên nhỏ lặp lại, không dựa trên thông số phần cứng. Hãy thử trong game và tinh chỉnh theo cảm giác của bạn.</p></div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="history-section" id="lich-su">
+          <div class="history-heading">
+            <div>
+              <div class="eyebrow"><span class="eyebrow-dot"></span> LƯU TRÊN THIẾT BỊ</div>
+              <h2>Lịch sử <span>cấu hình.</span></h2>
+            </div>
+            <span class="history-count" id="history-count">0 CẤU HÌNH</span>
+          </div>
+          <div class="history-list" id="history-list">
+            <div class="empty-history"><span aria-hidden="true">◌</span><p>Các cấu hình bạn lưu sẽ xuất hiện ở đây.</p></div>
+          </div>
+          <p class="history-footnote">Lịch sử và cấu hình đã lưu chỉ được giữ cục bộ trong trình duyệt này.</p>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top section-wrap">
+        <a class="brand" href="#home" aria-label="ĐỎ NHẠY FF - Về đầu trang">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M20 5v9m0 12v9M5 20h9m12 0h9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" /><circle cx="20" cy="20" r="6.2" stroke="currentColor" stroke-width="2.6" /><circle cx="20" cy="20" r="1.8" fill="currentColor" /></svg>
+          </span>
+          <span class="brand-name">ĐỎ NHẠY <span>FF</span></span>
+        </a>
+        <p>Cấu hình khởi điểm. Cảm giác chơi là của bạn.</p>
+        <a class="back-top" href="#home">LÊN ĐẦU TRANG <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="footer-bottom section-wrap">
+        <span>© 2026 ĐỎ NHẠY FF</span>
+        <span>Đây là công cụ tham khảo độc lập, không liên kết với Garena hoặc Free Fire.</span>
+      </div>
+    </footer>
+
+    <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+  </body>
+</html>
