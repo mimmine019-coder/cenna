@@ -1,0 +1,121 @@
+# ĐỎ NHẠY FF — development stack
+# Runs the app from the cloned source (bind mounts + live reload).
+# Web entry point: host port 3000 → Vite dev server (5173).
+# API: internal only on 4000; the browser reaches it through Vite's /api proxy.
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: on-failure
+    environment:
+      POSTGRES_USER: dodeptep
+      POSTGRES_PASSWORD: dodeptep_dev
+      POSTGRES_DB: dodeptep
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U dodeptep -d dodeptep']
+      interval: 5s
+      timeout: 3s
+      retries: 30
+
+  # One-shot: applies the schema and seeds catalog/presets/content/admin.
+  migrate:
+    image: node:22-alpine
+    working_dir: /src
+    restart: 'no'
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ${BASE44_PROJECT_ROOT}/server:/src
+      - server_node_modules:/src/node_modules
+    env_file:
+      - ${BASE44_PROJECT_ROOT}/.env.base44-defaults
+      - /run/base44/app.env
+    environment:
+      NODE_ENV: development
+      DATABASE_URL: postgres://dodeptep:dodeptep_dev@db:5432/dodeptep
+    command:
+      - sh
+      - -ec
+      - npm install --no-audit --no-fund --prefer-offline && npm run migrate && npm run seed
+
+  api:
+    image: node:22-alpine
+    working_dir: /src
+    restart: on-failure
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    volumes:
+      - ${BASE44_PROJECT_ROOT}/server:/src
+      - server_node_modules:/src/node_modules
+    env_file:
+      - ${BASE44_PROJECT_ROOT}/.env.base44-defaults
+      - /run/base44/app.env
+    environment:
+      NODE_ENV: development
+      PORT: 4000
+      DATABASE_URL: postgres://dodeptep:dodeptep_dev@db:5432/dodeptep
+    command:
+      - sh
+      - -ec
+      - npm install --no-audit --no-fund --prefer-offline && exec npm run dev
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          node -e "fetch('http://127.0.0.1:4000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 90s
+    labels:
+      base44.project: 'ĐỎ NHẠY FF API'
+      base44.kind: api
+
+  web:
+    image: node:22-alpine
+    working_dir: /src
+    restart: on-failure
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - '3000:5173'
+    volumes:
+      - ${BASE44_PROJECT_ROOT}/web:/src
+      - web_node_modules:/src/node_modules
+    environment:
+      # Bare entries: forwarded from the sandbox environment when present.
+      BASE44_PREVIEW_MODE:
+      BASE44_SANDBOX_HOST_DOMAIN:
+      BASE44_PUBLIC_HOST_SUFFIX:
+      __VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS:
+      VITE_API_PROXY_TARGET: http://api:4000
+      CHOKIDAR_USEPOLLING: '1'
+    command:
+      - sh
+      - -ec
+      - npm install --no-audit --no-fund --prefer-offline && exec npm run dev -- --host 0.0.0.0 --port 5173
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          node -e "fetch('http://127.0.0.1:5173/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 90s
+    labels:
+      base44.project: 'ĐỎ NHẠY FF'
+      base44.kind: web
+      base44.port: '3000'
+
+volumes:
+  db_data:
+  server_node_modules:
+  web_node_modules:
